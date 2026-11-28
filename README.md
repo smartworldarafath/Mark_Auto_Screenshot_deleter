@@ -22,6 +22,21 @@
 
 ---
 
+
+<div align="center">
+
+### 🛠️ Languages & Tech Stack
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/smartworldarafath/smartworldarafath/main/assets/readme/dark/pill-kotlin.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/smartworldarafath/smartworldarafath/main/assets/readme/light/pill-kotlin.svg" />
+    <img src="https://raw.githubusercontent.com/smartworldarafath/smartworldarafath/main/assets/readme/dark/pill-kotlin.svg" alt="Kotlin" />
+  </picture>
+</p>
+
+</div>
+
 ## 💡 Why Mark?
 
 Most screenshots we take on our smartphones are **disposable**. We capture a transaction confirmation, a tracking code, an address, a quick chat snippet to forward, or a temporary boarding pass. Once viewed or shared, their purpose is finished.
