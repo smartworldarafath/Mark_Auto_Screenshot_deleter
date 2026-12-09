@@ -5,6 +5,12 @@
 <h1 align="center">Mark - Auto Screenshot Deleter</h1>
 
 <p align="center">
+  <a href="https://github.com/smartworldarafath/Mark_Auto_Screenshot_deleter/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Mark_Auto_Screenshot_deleter/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/Mark_Auto_Screenshot_deleter/"><img src="https://hits.sh/github.com/smartworldarafath/Mark_Auto_Screenshot_deleter.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Mark_Auto_Screenshot_deleter/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Mark_Auto_Screenshot_deleter?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
+
+<p align="center">
   <strong>The intelligent screenshot utility for Android — automatically purge ephemeral screenshots, prevent gallery clutter, and reclaim storage with smart auto-delete timers.</strong>
 </p>
 
@@ -22,7 +28,6 @@
 
 ---
 
-
 <div align="center">
 
 ### 🛠️ Languages & Tech Stack
@@ -36,13 +41,6 @@
 </p>
 
 </div>
-
-
-<p align="center">
-  <a href="https://github.com/smartworldarafath/Mark_Auto_Screenshot_deleter/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Mark_Auto_Screenshot_deleter/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
-  <a href="https://hits.sh/github.com/smartworldarafath/Mark_Auto_Screenshot_deleter/"><img src="https://hits.sh/github.com/smartworldarafath/Mark_Auto_Screenshot_deleter.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
-  <a href="https://github.com/smartworldarafath/Mark_Auto_Screenshot_deleter/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Mark_Auto_Screenshot_deleter?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
-</p>
 
 ## 💡 Why Mark?
 
